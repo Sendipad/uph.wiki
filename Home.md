@@ -1,5 +1,3 @@
-Select language :
-# اختر لغتك
-
+# Select language : 
 - [العربية](./Home-AR)
 - [English](./Home-EN)
