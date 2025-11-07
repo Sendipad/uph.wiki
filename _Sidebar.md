@@ -1,0 +1,1 @@
+[اعدادت الطرف الرئيسي](party_master_settings_ar)
